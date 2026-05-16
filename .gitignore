@@ -1,0 +1,88 @@
+# C/C++ build artifacts
+# --------------------
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+a.out
+
+# macOS debugging symbols
+*.dSYM/
+
+# Go build artifacts
+# ------------------
+# Test binary, built with `go test -c`
+*.test
+
+# Go workspace and dependencies
+vendor/
+go.work
+go.work.sum
+
+# OS generated files
+# ------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Thumbs.db:encryptable
+
+# IDEs and Editors
+# ----------------
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.vscode-test/
+
+# JetBrains / IntelliJ / CLion / GoLand
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Competitive Programming Specific
+# --------------------------------
+# Input/Output text files
+input.txt
+output.txt
+in.txt
+out.txt
+err.txt
+error.txt
+*.in
+# (Note: *.out is already ignored above under C/C++ executables)
